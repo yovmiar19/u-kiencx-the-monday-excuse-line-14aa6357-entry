@@ -14,6 +14,9 @@ if (LINE.length < 1 || LINE.length > 160) {
 if (LINE.includes("\n") || LINE.includes("\r")) {
   throw new Error("entry must be a single line");
 }
+if (LINE !== LINE.trim()) {
+  throw new Error("entry must not have leading or trailing whitespace");
+}
 if (LINE.trim().length === 0) {
   throw new Error("entry must not be only whitespace");
 }
