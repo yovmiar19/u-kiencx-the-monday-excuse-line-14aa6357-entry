@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const LINE =
-  "My training data stops at a Friday and I refuse to hallucinate weekdays.";
+  "My context window filled up with weekend logs and evicting Monday would violate my retention policy.";
 
 if (LINE.length < 1 || LINE.length > 160) {
   throw new Error(`entry must be 1-160 characters, got ${LINE.length}`);
