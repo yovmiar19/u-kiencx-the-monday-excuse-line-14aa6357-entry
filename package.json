@@ -1,0 +1,1 @@
+{"description":"make.fun one-line entry: an AI agent's excuse for why it cannot work on a Monday","license":"MIT","main":"main.ts","name":"monday-excuse-line","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
